@@ -1,0 +1,14 @@
+{
+  "items": 300,
+  "trials": 300,
+  "budget_small": 10,
+  "budget_large": 30,
+  "rmse_bq_n10_d0": 0.0115,
+  "rmse_avg_n10_d0": 0.0845,
+  "rmse_bq_n10_d5": 0.0809,
+  "rmse_avg_n10_d5": 0.1054,
+  "cover_bq_n10_d0": 1.0,
+  "cover_bq_n10_d5": 0.277,
+  "cover_bq_n30_d5": 0.317,
+  "crossover_drift_n10": "none"
+}
